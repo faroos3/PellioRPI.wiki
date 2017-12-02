@@ -1,4 +1,4 @@
-### Installing MySQL on Microsoft Windows
+# Installing MySQL on Microsoft Windows
 
 The easiest way to get MySQL is to use the top installer at https://dev.mysql.com/downloads/windows/installer/
 
