@@ -11,7 +11,7 @@ and MySQL installer.
 After downloading the installer, run it.
 
 Click Next.
-Select Devoloper Default and click Next.
+Select Developer Default and click Next.
 
 Click Yes if asked to skip missing extras.
 Click Execute to download all components.
@@ -21,10 +21,10 @@ Click Next.
 Click Next.
 
 Enter a password for MySQL at the top. We will use this connect to the server.
-Add a User at the botton. This will be you.
+Add a User at the bottom. This will be you.
 Click Next.
 
-Uncheck run at startup if desired (This reccomended unless you will be working 24/7).
+Uncheck run at startup if desired (This is recommended unless you will be working 24/7).
 Click Next.
 Click Next.
 Click Execute.
@@ -41,7 +41,7 @@ Click Finish.
 
 ### Running and stopping the server on Windows
 If you just installed MySQL the server should already be running. Unchecking "run at startup" during installation will require you to start the server manually when you boot your computer.
-To start or stop the server, go to your taskbar in the botton right and click on the MySQL Notifier, go to MySQL57, and click on either Start or Stop.
+To start or stop the server, go to your taskbar in the bottom right and click on the MySQL Notifier, go to MySQL57, and click on either Start or Stop.
 
 ### Creating the database
 Open the MySQL Shell that was installed and enter:
