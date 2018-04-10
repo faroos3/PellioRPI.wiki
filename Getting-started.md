@@ -18,5 +18,7 @@ If you feel as if you have contributed, submit a PR and a member of the Pellio t
 
 ### Location of certain files
 For the signup.html file, go to PellioRPI/accounts/templates/accounts
+
 For all other .html files, go to PellioRPI/home/templates/home
+
 For .css and .javascript files, go to PellioRPI/home/static/home
