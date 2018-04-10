@@ -16,7 +16,7 @@ Once you have the dependencies set up, go ahead and clone the repository!
 ### Pushing changes
 If you feel as if you have contributed, submit a PR and a member of the Pellio team will review your code. If approved, it will be integrated into the project!
 
-### Location of certain files:
+### Location of certain files
 For the signup.html file, go to PellioRPI/accounts/templates/accounts
 For all other .html files, go to PellioRPI/home/templates/home
 For .css and .javascript files, go to PellioRPI/home/static/home
